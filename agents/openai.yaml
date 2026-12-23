@@ -1,0 +1,3 @@
+interface:
+  display_name: "Swarm It"
+  short_description: "Run Codex subagents in parallel as host load allows"

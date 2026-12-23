@@ -1,3 +1,9 @@
+**📋 Tempel di Codex untuk memasang dan mengatur Swarm It secara otomatis**
+
+```text
+Periksa dan pasang https://github.com/eonpaper123/swarm-it untuk semua proyek Codex saya, tambahkan perintah “swarm it” ke file AGENTS.md global saya tanpa menimpa aturan yang ada, lalu pastikan perintah itu berfungsi.
+```
+
 <p align="center">
   <img src="../assets/swarm-it.svg" width="100%" alt="Swarm It — satu skuadron lebah piksel lepas landas">
 </p>

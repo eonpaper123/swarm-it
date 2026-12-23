@@ -1,3 +1,9 @@
+<p dir="rtl"><strong>📋 الصق هذا النص في Codex للتثبيت والإعداد تلقائيًا</strong></p>
+
+```text
+راجع https://github.com/eonpaper123/swarm-it وثبّته لجميع مشاريعي في Codex، وأضف أمر «swarm it» إلى ملف AGENTS.md العام مع الحفاظ على القواعد الحالية، ثم تحقّق من أنه يعمل.
+```
+
 <p align="center">
   <img src="../assets/swarm-it.svg" width="100%" alt="Swarm It — سرب من النحل المرسوم بالبكسل يقلع في مهمة">
 </p>

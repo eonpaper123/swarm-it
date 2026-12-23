@@ -1,3 +1,9 @@
+**📋 Paste this into Codex for automatic setup**
+
+```text
+Review and install https://github.com/eonpaper123/swarm-it as a global Codex skill, add the "swarm it" trigger to my global AGENTS.md without overwriting existing rules, and verify the setup.
+```
+
 <p align="center">
   <img src="assets/swarm-it.svg" width="100%" alt="Swarm It — a squadron of pixel bees takes flight">
 </p>

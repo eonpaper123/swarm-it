@@ -1,3 +1,9 @@
+<p dir="rtl"><strong>📋 خودکار تنصیب اور سیٹ اپ کے لیے یہ عبارت Codex میں پیسٹ کریں</strong></p>
+
+```text
+https://github.com/eonpaper123/swarm-it کا جائزہ لے کر اسے میرے تمام Codex پروجیکٹس کے لیے انسٹال کرو، موجودہ قواعد کو برقرار رکھتے ہوئے میری گلوبل AGENTS.md فائل میں "swarm it" کمانڈ شامل کرو اور تصدیق کرو کہ یہ کام کرتی ہے۔
+```
+
 <p align="center">
   <img src="../assets/swarm-it.svg" width="100%" alt="Swarm It — پکسلوں سے بنی شہد کی مکھیوں کا دستہ پرواز بھرتے ہوئے">
 </p>

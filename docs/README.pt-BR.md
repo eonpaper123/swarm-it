@@ -1,3 +1,9 @@
+**📋 Cole no Codex para instalar e configurar o Swarm It**
+
+```text
+Revise e instale https://github.com/eonpaper123/swarm-it como uma skill global do Codex, adicione o comando “swarm it” ao meu AGENTS.md global sem sobrescrever as regras existentes e verifique se funciona.
+```
+
 <p align="center">
   <img src="../assets/swarm-it.svg" width="100%" alt="Swarm It — um esquadrão de abelhas pixeladas levanta voo">
 </p>

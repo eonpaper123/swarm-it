@@ -1,3 +1,9 @@
+**📋 复制给 Codex，自动安装并配置**
+
+```text
+请检查 https://github.com/eonpaper123/swarm-it 并将其安装为 Codex 全局技能，保留全局 AGENTS.md 的原有规则，添加“swarm it”口令并验证生效。
+```
+
 <p align="center">
   <img src="../assets/swarm-it.svg" width="100%" alt="Swarm It 像素蜜蜂编队起飞">
 </p>

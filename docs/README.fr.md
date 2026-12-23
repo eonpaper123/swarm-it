@@ -1,3 +1,9 @@
+**📋 Collez ce texte dans Codex pour installer et configurer Swarm It**
+
+```text
+Examine puis installe https://github.com/eonpaper123/swarm-it pour tous mes projets Codex, ajoute la commande « swarm it » à mon fichier AGENTS.md global sans écraser les règles existantes et vérifie que tout fonctionne.
+```
+
 <p align="center">
   <img src="../assets/swarm-it.svg" width="100%" alt="Swarm It — une escadrille d’abeilles en pixels prend son envol">
 </p>
